@@ -67,13 +67,6 @@ launchctl load "$CAPS_PLIST"
 
 
 # -----------------------------------------------------------------------------
-# Trackpad / Mouse — 커서 속도만 (gesture 들은 README §3 의 수동 체크리스트)
-# -----------------------------------------------------------------------------
-defaults write -g com.apple.trackpad.scaling -float 2.0      # 트랙패드 커서 속도
-defaults write -g com.apple.mouse.scaling -float 1.0         # 마우스 커서 속도
-
-
-# -----------------------------------------------------------------------------
 # Finder
 # -----------------------------------------------------------------------------
 defaults write com.apple.finder AppleShowAllFiles -bool true             # 숨김 파일 보이기
